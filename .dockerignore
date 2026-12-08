@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+**/.gradle
+**/build
+.git
+.local
+release
+.env
+
+.env.lan

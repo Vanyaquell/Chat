@@ -1,0 +1,7 @@
+{
+  "appId": "local.chat.messenger",
+  "appName": "Чат",
+  "webDir": "www",
+  "server": { "hostname": "localhost", "androidScheme": "https", "cleartext": false },
+  "android": { "allowMixedContent": false }
+}

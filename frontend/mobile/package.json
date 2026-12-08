@@ -1,0 +1,11 @@
+{
+  "name": "chat-messenger-android",
+  "version": "0.2.7",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/app": "7.1.0",
+    "@capacitor/core": "7.6.11",
+    "@capacitor/push-notifications": "7.0.7"
+  }
+}

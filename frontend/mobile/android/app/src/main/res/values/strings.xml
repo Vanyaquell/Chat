@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Чат</string>
+    <string name="title_activity_main">Чат</string>
+    <string name="package_name">local.chat.messenger</string>
+    <string name="custom_url_scheme">local.chat.messenger</string>
+</resources>

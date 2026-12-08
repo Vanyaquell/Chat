@@ -1,0 +1,11 @@
+services:
+  app:
+    environment:
+      CHAT_BROWSER_ORIGINS: "https://${CHAT_LAN_IP:?Set CHAT_LAN_IP}:8443"
+  tls:
+    environment:
+      CHAT_LAN_IP: "${CHAT_LAN_IP:?Set CHAT_LAN_IP}"
+    ports:
+      - "${CHAT_LAN_IP:?Set CHAT_LAN_IP}:8443:8443"
+    volumes:
+      - ./Caddyfile.lan:/etc/caddy/Caddyfile:ro

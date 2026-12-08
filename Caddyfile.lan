@@ -1,0 +1,9 @@
+{
+    default_sni {$CHAT_LAN_IP}
+    auto_https disable_redirects
+}
+
+https://{$CHAT_TLS_HOST}:8443, https://{$CHAT_LAN_IP}:8443 {
+    tls internal
+    reverse_proxy app:8080
+}

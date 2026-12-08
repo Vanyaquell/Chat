@@ -1,0 +1,9 @@
+{
+    default_sni {$CHAT_HOTSPOT_IP}
+    auto_https disable_redirects
+}
+
+https://{$CHAT_HOTSPOT_IP}:8443 {
+    tls internal
+    reverse_proxy app:8080
+}
